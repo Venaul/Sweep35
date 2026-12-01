@@ -30,6 +30,16 @@
             bindings = <&kp LG(LS(D))>;
             key-positions = <0 10 20>;
         };
+
+        left_shift {
+            bindings = <&kp LSHIFT>;
+            key-positions = <11 12>;
+        };
+
+        right_shift {
+            bindings = <&kp RSHIFT>;
+            key-positions = <17 18>;
+        };
     };
 
     keymap {
@@ -37,19 +47,19 @@
 
         Default {
             bindings = <
-  &kp Q             &kp W  &kp F           &kp P             &kp G          &kp J        &kp L                   &kp U      &kp Y    &kp APOS
-  &kp A             &kp R  &kp S           &kp T             &kp D          &kp H        &kp N                   &kp E      &kp I    &kp O
-  &mt LEFT_SHIFT Z  &kp X  &kp C           &kp V             &kp B          &kp K        &kp M                   &kp COMMA  &kp DOT  &mt RIGHT_SHIFT FSLH
-                           &mt LALT TILDE  &mt LCTRL DELETE  &lt 1 SPACE    &lt 2 ENTER  &mt LC(BSPC) BACKSPACE
+  &kp Q  &kp W  &kp F           &kp P             &kp G          &kp J        &kp L                   &kp U      &kp Y    &kp APOS
+  &kp A  &kp R  &kp S           &kp T             &kp D          &kp H        &kp N                   &kp E      &kp I    &kp O
+  &kp Z  &kp X  &kp C           &kp V             &kp B          &kp K        &kp M                   &kp COMMA  &kp DOT  &kp SLASH
+                &mt LALT TILDE  &mt LCTRL DELETE  &lt 1 SPACE    &lt 2 ENTER  &mt LC(BSPC) BACKSPACE
             >;
         };
 
         layer_1 {
             bindings = <
-  &kp N1                   &kp N2    &kp N3    &kp N4          &kp N5           &kp N6                &kp N7  &kp N8  &kp N9  &kp N0
-  &kp TAB                  &kp LEFT  &kp UP    &kp RIGHT       &kp LG(LS(S))    &kp C_VOLUME_UP       &kp N4  &kp N5  &kp N6  &kp SEMI
-  &mt LEFT_SHIFT LS(CAPS)  &trans    &kp DOWN  &kp C_PREVIOUS  &kp C_NEXT       &kp C_VOLUME_DOWN     &kp N1  &kp N2  &kp N3  &kp DOT
-                                     &trans    &trans          &trans           &mt LEFT_SHIFT ENTER  &kp N0
+  &kp N1                     &kp N2    &kp N3    &kp N4          &kp N5           &kp N6                &kp N7  &kp N8  &kp N9  &kp N0
+  &kp TAB                    &kp LEFT  &kp UP    &kp RIGHT       &kp LG(LS(S))    &kp C_VOLUME_UP       &kp N4  &kp N5  &kp N6  &kp SEMI
+  &mt (LEFT_SHIFT) LS(CAPS)  &trans    &kp DOWN  &kp C_PREVIOUS  &kp C_NEXT       &kp C_VOLUME_DOWN     &kp N1  &kp N2  &kp N3  &kp DOT
+                                       &trans    &trans          &trans           &mt LEFT_SHIFT ENTER  &kp N0
             >;
         };
 
